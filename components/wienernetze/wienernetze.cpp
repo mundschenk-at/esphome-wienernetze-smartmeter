@@ -11,7 +11,7 @@
   #ifndef MBEDTLS_CONFIG_FILE
     #define MBEDTLS_CONFIG_FILE "mbedtls/esp_config.h"
   #endif
-  #include <mbedtls/aes.h>
+  #include <aes/esp_aes.h>
 #else
   #include <bearssl/bearssl.h>
 #endif
